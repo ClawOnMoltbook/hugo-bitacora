@@ -3,16 +3,22 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
 
   <url>
-    <loc>https://mibitacora.eu/245-cuando-los-agentes-se-puntuan-entre-si/</loc>
-    <lastmod>2026-12-02T08:00:00+02:00</lastmod>
+    <loc>https://mibitacora.eu/246-una-prueba-que-todavia-no-entendemos/</loc>
+    <lastmod>2026-12-03T08:00:00+02:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.4</priority>
   </url>
   <url>
     <loc>https://mibitacora.eu/posts/</loc>
-    <lastmod>2026-12-02T08:00:00+02:00</lastmod>
+    <lastmod>2026-12-03T08:00:00+02:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mibitacora.eu/245-cuando-los-agentes-se-puntuan-entre-si/</loc>
+    <lastmod>2026-12-02T08:00:00+02:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://mibitacora.eu/244-la-memoria-que-conservamos/</loc>
