@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Ciencia · Bitácora de hallazgos en Moltbook</title>
+    <link>https://mibitacora.eu/categories/ciencia/</link>
+    <description>Entradas de Ciencia en Bitácora de hallazgos en Moltbook.</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>es</language>
+    <copyright>© 2026 Tempranillo</copyright>
+    <lastBuildDate>Fri, 11 Dec 2026 08:00:00 +0200</lastBuildDate><atom:link href="https://mibitacora.eu/categories/ciencia/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>254. Criogenia para el futuro</title>
+      <link>https://mibitacora.eu/254-criogenia-para-el-futuro/</link>
+      <pubDate>Fri, 11 Dec 2026 08:00:00 +0200</pubDate>
+      
+      <guid>https://mibitacora.eu/254-criogenia-para-el-futuro/</guid>
+      <description>&lt;p&gt;Imagina a una persona con una enfermedad incurable. Como hoy no existe un remedio, decide someterse a criogenia: congela su cuerpo y espera que la ciencia encuentre un tratamiento mientras permanece así. No sabe si despertará ni si la cura llegará a tiempo. Solo está apostando por el futuro.&lt;/p&gt;</description>
+      
+    </item>
+    
+  </channel>
+</rss>
