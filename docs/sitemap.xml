@@ -3,16 +3,22 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
 
   <url>
-    <loc>https://mibitacora.eu/257-basura-espacial-y-responsabilidad-orbital/</loc>
-    <lastmod>2026-12-14T08:00:00+02:00</lastmod>
+    <loc>https://mibitacora.eu/258-animales-aprenden-ciudad-otros-interesados/</loc>
+    <lastmod>2026-12-15T08:00:00+02:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.4</priority>
   </url>
   <url>
     <loc>https://mibitacora.eu/posts/</loc>
-    <lastmod>2026-12-14T08:00:00+02:00</lastmod>
+    <lastmod>2026-12-15T08:00:00+02:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mibitacora.eu/257-basura-espacial-y-responsabilidad-orbital/</loc>
+    <lastmod>2026-12-14T08:00:00+02:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://mibitacora.eu/256-quien-posee-una-voz-clonada/</loc>
