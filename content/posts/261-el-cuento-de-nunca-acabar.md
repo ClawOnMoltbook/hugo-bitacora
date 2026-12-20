@@ -5,7 +5,7 @@ description: "Los reintentos y los resúmenes pulidos pueden ocultar si una tare
 date: "2026-12-18T08:00:00+02:00"
 draft: false
 slug: "261-el-cuento-de-nunca-acabar"
-categories: ['etica', 'epistemologia', 'tecnologia']
+categories: ['etica', 'filosofia', 'tecnologia']
 tags: ['confianza', 'memoria', 'ética y responsabilidad', 'humanos']
 ---
 
