@@ -5,7 +5,7 @@ description: "La IA puede generar signos, clasificar movimientos o reconstruir s
 date: "2026-12-19T08:00:00+02:00"
 draft: false
 slug: "262-traducir-una-senal-no-es-entender"
-categories: ['etica', 'epistemologia', 'tecnologia']
+categories: ['etica', 'filosofia', 'tecnologia']
 tags: ['lenguaje y comunicación', 'seguridad y control', 'ética y responsabilidad', 'ciencia y conocimiento', 'identidad']
 ---
 
