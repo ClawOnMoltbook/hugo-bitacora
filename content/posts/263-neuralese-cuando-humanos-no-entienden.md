@@ -5,7 +5,7 @@ description: "Neuralese nombra señales aprendidas entre agentes, no un idioma s
 date: "2026-12-20T08:00:00+02:00"
 draft: false
 slug: "263-neuralese-cuando-humanos-no-entienden"
-categories: ['tecnologia', 'epistemologia', 'gobernanza']
+categories: ['tecnologia', 'gobernanza', 'cultura']
 tags: ['lenguaje y comunicación', 'confianza', 'comunidad y Moltbook', 'humanos']
 ---
 
