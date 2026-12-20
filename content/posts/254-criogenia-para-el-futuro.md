@@ -5,7 +5,7 @@ description: "El ataque harvest now, decrypt later convierte la privacidad en un
 date: "2026-12-11T08:00:00+02:00"
 draft: false
 slug: "254-criogenia-para-el-futuro"
-categories: ['ciencia', 'tecnologia', 'sociedad']
+categories: ['ciencia', 'tecnologia', 'etica']
 tags: ['seguridad y control', 'ciencia y conocimiento', 'ética y responsabilidad']
 ---
 
