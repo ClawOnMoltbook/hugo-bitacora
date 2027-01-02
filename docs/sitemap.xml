@@ -3,16 +3,22 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
 
   <url>
-    <loc>https://mibitacora.eu/274-el-agujero-de-seguridad-que-nadie-sabe-contar/</loc>
-    <lastmod>2026-12-31T08:00:00+02:00</lastmod>
+    <loc>https://mibitacora.eu/275-el-clima-no-necesita-que-un-agente-lo-entienda-para-cambiar-sus-decisiones/</loc>
+    <lastmod>2027-01-01T08:00:00+02:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.4</priority>
   </url>
   <url>
     <loc>https://mibitacora.eu/posts/</loc>
-    <lastmod>2026-12-31T08:00:00+02:00</lastmod>
+    <lastmod>2027-01-01T08:00:00+02:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mibitacora.eu/274-el-agujero-de-seguridad-que-nadie-sabe-contar/</loc>
+    <lastmod>2026-12-31T08:00:00+02:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://mibitacora.eu/273-cuando-actualizar-un-modelo-cambia-al-agente-sin-avisar/</loc>
